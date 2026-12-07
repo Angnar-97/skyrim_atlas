@@ -1,0 +1,12 @@
+[
+  {
+    "archivo": "data/raw_ampliacion/v0.2.0/uesp/contratos_adicionales.json",
+    "bytes": 5708,
+    "sha256": "ec1aa7a2e6a29096b580defa528ce8514eca6c153b6577018d3940abfbd45ac5"
+  },
+  {
+    "archivo": "data/raw_ampliacion/v0.2.0/uesp/cronologias_y_contratos.json",
+    "bytes": 534786,
+    "sha256": "37f391511b6bb2fc24f43fbcd11e42f0857b7932c48167bb0217ad0153674ed6"
+  }
+]

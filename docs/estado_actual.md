@@ -1,0 +1,25 @@
+# Estado de la versión 0.2.0
+
+El 19 de noviembre de 2026 se amplió el Atlas de Skyrim y su lore con cronologías, recetas, alquimia y etapas técnicas de misión. El catálogo inicial mantiene 11.917 páginas: 4.791 del juego en español, 1.437 de lore en español y 5.689 de UESP. Las 40.727 páginas inventariadas incluyen plantillas y categorías; 36.462 pertenecen a los espacios de contenido examinados. La ampliación utiliza un lote separado de cronologías UESP y contratos de plantillas, sin reemplazar las revisiones anteriores.
+
+Se extrajeron 12.189 fichas y 107.466 atributos, conservando variantes dentro de cada página. La documentación bibliográfica comprende 3.559 notas y 16.066 entradas de listas seleccionadas. De los 68.135 enlaces, 61.275 se resolvieron dentro del catálogo; 4.220 apuntan a páginas recuperadas que quedaron fuera de la selección y 2.640 a destinos no recuperados. La vista `relaciones` reúne 54.531 enlaces de atributos con destino resuelto; no constituye un catálogo independiente de hechos narrativos.
+
+Los cruces entre wikis contienen 2.320 evidencias de identificador para 1.588 parejas de fichas. Cada prueba conserva el atributo de origen en ambas fuentes. Una página de objetos de UESP puede reunir varias fichas; las correspondencias señalan cuál de ellas aporta el ID, sin identificar la colección entera con un único objeto.
+
+Entre los conceptos representados hay 2.892 páginas clasificadas como personajes, 1.966 como libros, 1.853 como lugares, 833 como misiones, 575 como criaturas y 350 como ingredientes. Son recuentos documentales, con posibles solapamientos entre categorías, wikis y versiones; no miden poblaciones únicas del mundo ficticio.
+
+Quedan 947 páginas sin un concepto específico. Pueden incluir índices, mecánicas o contenido cuyo formato aún no se interpreta. Una nota bibliográfica carece de definición recuperada. Las plantillas sin expandir, los IDs variables y los valores compuestos se conservan explícitamente. La ausencia de una marca de expansión no acredita que el contenido pertenezca al juego original.
+
+Las pruebas de reglas cubren la separación entre lore y juego, las expansiones, los niveles variables, las redirecciones, las notas y las fichas anidadas. Los controles de entrega verifican claves, integridad de SQLite, procedencia de todas las páginas, exportaciones CSV y casos comprobados en las fuentes. Los resultados ejecutables quedan en `resumen_calidad.json` y, en el proyecto local, en `auditoria/validacion.json`.
+
+La ampliación incorpora 1.089 entradas documentales de cronología de las seis eras en ambas fuentes. Conservan rótulos, fechas, aproximaciones, límites, referencias y vínculos. Las fuentes no se fusionan y sus entradas no se cuentan como acontecimientos únicos. Los pasajes narrativos permanecen localizables por revisión y huella.
+
+Las misiones comprenden 624 bloques técnicos de 553 páginas, con 6.314 filas de etapas y 2.637 objetivos. De esas etapas, 3.130 tienen número y fila documentados, 90 conservan una marca de número desconocido y 3.094 se declaran sin entrada de diario. La extracción incluye todas las plantillas Journal Entries identificadas en los espacios recuperados. No se reconstruye un grafo de transiciones ni se atribuyen todos los desenlaces a una misma partida.
+
+La fabricación reúne 1.905 registros de 153 tablas: recetas, transformaciones, documentos alquímicos y requisitos generales. Incluye 75 recetas de cocina, 15 de horneado, 509 de herrería, 45 de la forja de atronach, 46 de bastones, 185 registros de construcción y 402 de mobiliario, además de otros sistemas. Una receta puede reaparecer en varias páginas. Las 2.231 filas examinadas conservan su tratamiento, incluidas continuaciones, totales y exclusiones.
+
+La alquimia deriva 5.022 parejas y 714.009 tríos con al menos un efecto compartido a partir de 190 fichas UESP y 60 efectos resueltos. Los 719.031 registros son combinaciones calculadas, distintas de las 28 recetas escritas del juego. No se calcula potencia, precio ni ventajas como Purity. Los contextos y categorías de cada ingrediente deben consultarse antes de suponer disponibilidad conjunta.
+
+El contraste editorial compara 1.383 atributos numéricos simples entre fichas relacionadas por ID: 1.336 coinciden y 47 difieren. Cada comparación conserva los dos atributos. Se documentan también discrepancias cronológicas, recetas erróneas y sintaxis irregular de las fuentes. Las 947 páginas sin concepto reciben un cribado independiente, sin cambiar la clasificación original mediante suposiciones.
+
+El [informe de ampliación](ampliacion_0.2.md) explica decisiones y límites. La validación contrasta todas las combinaciones alquímicas mediante conjuntos, comprueba procedencia, claves y CSV y verifica casos concretos de fechas, etapas, cantidades y alternativas. Siguen abiertos los módulos dinámicos, las genealogías narradas y el contraste con los registros de todas las versiones del juego. El paquete permanece local, sin publicación en Kaggle, y conserva la entrega 0.1.0.

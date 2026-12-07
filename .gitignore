@@ -1,0 +1,10 @@
+# Entorno de Python y archivos temporales
+.venv/
+__pycache__/
+*.py[cod]
+
+# Datos originales, caches y tablas generadas
+/data/
+
+# Paquetes que se adjuntan a las releases
+/dist/

@@ -1,0 +1,232 @@
+[
+  {
+    "control": "integridad_sqlite",
+    "correcto": true,
+    "detalle": ""
+  },
+  {
+    "control": "claves_externas",
+    "correcto": true,
+    "detalle": []
+  },
+  {
+    "control": "seleccion_cubre_inventario",
+    "correcto": true,
+    "detalle": {
+      "inventario": 36462,
+      "decisiones": 36462
+    }
+  },
+  {
+    "control": "seleccion_identica_al_catalogo",
+    "correcto": true,
+    "detalle": {
+      "seleccion": 11917,
+      "catalogo": 11917
+    }
+  },
+  {
+    "control": "revisiones_y_huellas_de_todas_las_paginas",
+    "correcto": true,
+    "detalle": []
+  },
+  {
+    "control": "csv_coinciden_con_sqlite_y_esquema",
+    "correcto": true,
+    "detalle": []
+  },
+  {
+    "control": "origenes_de_los_enlaces",
+    "correcto": true,
+    "detalle": []
+  },
+  {
+    "control": "ids_juego_no_convertidos_en_numeros",
+    "correcto": true,
+    "detalle": ""
+  },
+  {
+    "control": "valores_cero_conservados",
+    "correcto": true,
+    "detalle": ""
+  },
+  {
+    "control": "muestra:fandom_es:Balgruuf el Grande:base_id",
+    "correcto": true,
+    "detalle": ""
+  },
+  {
+    "control": "muestra:uesp:Skyrim:Balgruuf the Greater:base_id",
+    "correcto": true,
+    "detalle": ""
+  },
+  {
+    "control": "muestra:fandom_es:Antes de la tormenta (Skyrim):id_juego",
+    "correcto": true,
+    "detalle": ""
+  },
+  {
+    "control": "muestra:uesp:Skyrim:Bleak Falls Barrow (quest):id_juego",
+    "correcto": true,
+    "detalle": ""
+  },
+  {
+    "control": "lore_separado_de_ficha_alduin",
+    "correcto": true,
+    "detalle": ""
+  },
+  {
+    "control": "variantes_de_capitan_valmir",
+    "correcto": true,
+    "detalle": ""
+  },
+  {
+    "control": "expansion_serana",
+    "correcto": true,
+    "detalle": ""
+  },
+  {
+    "control": "contraparte_balgruuf",
+    "correcto": true,
+    "detalle": ""
+  },
+  {
+    "control": "correspondencias_a_fichas_y_atributos_exactos",
+    "correcto": true,
+    "detalle": 0
+  },
+  {
+    "control": "editorial_procedencia_de_todos_los_documentos",
+    "correcto": true,
+    "detalle": []
+  },
+  {
+    "control": "todas_las_plantillas_de_etapas_y_sus_filas",
+    "correcto": true,
+    "detalle": {
+      "plantillas": 568,
+      "filas_esperadas": 3220,
+      "filas": 3220,
+      "errores": []
+    }
+  },
+  {
+    "control": "etapas_vacias_son_numeros_declarados",
+    "correcto": true,
+    "detalle": {
+      "fuente": 3094,
+      "tabla": 3094
+    }
+  },
+  {
+    "control": "etapas_vacias_no_inventan_flags",
+    "correcto": true,
+    "detalle": ""
+  },
+  {
+    "control": "MQ102_conserva_dos_variantes_etapa_10",
+    "correcto": true,
+    "detalle": [
+      2,
+      1
+    ]
+  },
+  {
+    "control": "objetivos_conservan_alias_dinamicos",
+    "correcto": true,
+    "detalle": 196
+  },
+  {
+    "control": "cronologias_uesp_cubren_todas_las_history_entry",
+    "correcto": true,
+    "detalle": []
+  },
+  {
+    "control": "amanecer_no_recibe_anios_lineales",
+    "correcto": true,
+    "detalle": ""
+  },
+  {
+    "control": "notas_UOL_conservadas_y_marcadas",
+    "correcto": true,
+    "detalle": ""
+  },
+  {
+    "control": "todas_las_filas_de_fabricacion_tienen_tratamiento",
+    "correcto": true,
+    "detalle": ""
+  },
+  {
+    "control": "ningun_total_se_publica_como_receta",
+    "correcto": true,
+    "detalle": ""
+  },
+  {
+    "control": "apple_pie_seis_ingredientes_y_dos_manzanas_de_cada",
+    "correcto": true,
+    "detalle": {
+      "Salt Pile": 1.0,
+      "Sack of Flour": 1.0,
+      "Butter": 1.0,
+      "Chicken's Egg": 1.0,
+      "Green Apple": 2.0,
+      "Red Apple": 2.0
+    }
+  },
+  {
+    "control": "lotes_flechas_anillos_clavos_bisagras",
+    "correcto": true,
+    "detalle": {
+      "Gold Ring": 2.0,
+      "Hinge": 2.0,
+      "Iron Arrow": 24.0,
+      "Nails": 10.0,
+      "Silver Ring": 2.0
+    }
+  },
+  {
+    "control": "piedra_sigilo_es_requisito_no_consumido",
+    "correcto": true,
+    "detalle": [
+      [
+        "Human Heart",
+        "consumido"
+      ],
+      [
+        "Black Soul Gem",
+        "consumido"
+      ],
+      [
+        "Sigil Stone",
+        "requisito_no_consumido"
+      ]
+    ]
+  },
+  {
+    "control": "dremora_dos_grupos_independientes_de_cinco_carnes",
+    "correcto": true,
+    "detalle": [
+      10,
+      2
+    ]
+  },
+  {
+    "control": "recetas_escritas_erroneas_no_se_corrigen_en_silencio",
+    "correcto": true,
+    "detalle": ""
+  },
+  {
+    "control": "alquimia_todos_los_conjuntos_y_conteo_exhaustivo",
+    "correcto": true,
+    "detalle": {
+      "parejas": 5022,
+      "trios": 714009,
+      "errores": []
+    }
+  },
+  {
+    "control": "diccionario_define_todos_los_campos_de_tablas",
+    "correcto": true,
+    "detalle": []
+  }
+]
