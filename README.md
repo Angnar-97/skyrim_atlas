@@ -1,6 +1,6 @@
-# Atlas de Skyrim y su lore
+# Atlas de Skyrim
 
-Este proyecto reúne un dataset relacional de *The Elder Scrolls V: Skyrim*, sus expansiones y el trasfondo de *The Elder Scrolls*. Parte de dos comunidades documentales: la [wiki de Elder Scrolls en español](https://elderscrolls.fandom.com/es/wiki/Lore) y [UESP](https://en.uesp.net/wiki/Skyrim:Skyrim). La documentación, los nombres de las tablas y los campos normalizados están en castellano; los valores originales conservan el idioma de su fuente.
+Este proyecto reúne un dataset relacional de *The Elder Scrolls V: Skyrim*, sus expansiones y el trasfondo de *The Elder Scrolls*. Parte de dos comunidades documentales: la [wiki de Elder Scrolls en español](https://elderscrolls.fandom.com/es/wiki/Lore) y [UESP](https://en.uesp.net/wiki/Skyrim:Skyrim). La documentación, los nombres de las tablas y los campos normalizados están en castellano, mientras que los valores originales conservan el idioma de su fuente.
 
 La versión **0.2.0** reúne el catálogo de fichas con cronologías, recetas, combinaciones alquímicas y etapas de misión. Este repositorio contiene el código, las pruebas y la documentación del proyecto. La distribución del dataset completo en CSV y SQLite se realiza mediante archivos adjuntos a las releases. Las cifras y los controles están en `resumen_calidad.json` dentro de cada entrega. La cobertura se mide contra las revisiones recuperadas, sin equipararla a una extracción completa de los archivos del juego. La publicación en Kaggle está pendiente.
 
@@ -8,7 +8,7 @@ Esta entrega contiene **11.917 registros de página, 12.189 fichas y 107.466 atr
 
 La ampliación añade **1.089 entradas de cronología**, **6.314 filas de etapas** y **2.637 objetivos** en 624 bloques técnicos de 553 páginas de misión. Modela **1.905 registros de recetas, transformaciones y requisitos** y deriva **719.031 combinaciones de alquimia**: 5.022 parejas y 714.009 tríos. Estas unidades tienen significados distintos y no deben sumarse. La [revisión editorial 0.2](docs/ampliacion_0.2.md) explica las decisiones, discrepancias y pruebas.
 
-## Consultar el dataset
+## Consultar el Dataset
 
 En el proyecto, los datos se encuentran en `data/candidato_kaggle/`. Dentro del ZIP, estos mismos archivos están en la raíz. La base `atlas_skyrim.sqlite` contiene tablas relacionadas y vistas de consulta. Los CSV usan UTF-8, coma como separador y comillas estándar. Los identificadores del juego son texto: deben importarse como tales para conservar los ceros iniciales y expresiones como `xx002B6C`.
 
